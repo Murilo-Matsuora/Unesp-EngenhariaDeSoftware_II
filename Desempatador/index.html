@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desempatador</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .form-container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .form-row {
+            display: flex;
+            gap: 15px;
+        }
+        .form-group {
+            flex: 1;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input[type="text"] {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: rgb(224, 224, 224);
+            color: black;
+            border-width: 3px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: rgb(192, 192, 192);
+        }
+        #submitBtn{
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        #submitBtn:hover {
+            background-color: #45a049;
+        }
+        #result {
+            margin-top: 20px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Desempatador</h1>
+    
+    <div class="form-container">
+        <div class="form-row">
+            <div class="form-group">
+                <label for="A_vitorias">Nº Vitórias A</label>
+                <input type="text" id="A_vitorias" name="A_vitorias">
+            </div>
+            <div class="form-group">
+                <label for="A_marcados">Gols Marcados A</label>
+                <input type="text" id="A_marcados" name="A_marcados">
+            </div>
+            <div class="form-group">
+                <label for="A_sofridos">Gols Sofridos A</label>
+                <input type="text" id="A_sofridos" name="A_sofridos">
+            </div>
+        </div>
+        
+        <div class="form-row">
+            <div class="form-group">
+                <label for="B_vitorias">Nº Vitórias B</label>
+                <input type="text" id="B_vitorias" name="B_vitorias">
+            </div>
+            <div class="form-group">
+                <label for="B_marcados">Gols Marcados B</label>
+                <input type="text" id="B_marcados" name="B_marcados">
+            </div>
+            <div class="form-group">
+                <label for="B_sofridos">Gols Sofridos B</label>
+                <input type="text" id="B_sofridos" name="B_sofridos">
+            </div>
+        </div>
+        
+        <div>
+            <button id="submitBtn" type="button">Submit</button>
+
+
+            <button id="clearBtn" type="button">Clear</button>
+        </div>
+    </div>
+    
+    <div>
+        <span>Result:</span>
+        <span id="result">?</span>
+    </div>
+
+    <script src="desempatador.js"></script>
+</body>
+</html>

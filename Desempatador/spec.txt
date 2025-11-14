@@ -1,0 +1,1 @@
+Decide se dois conjuntos de moedas de 25, 10 e 5 centavos são equivalentes.
